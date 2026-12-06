@@ -1,6 +1,7 @@
 # DRP-125: Data Cleaning dan Analisis Data Music Genre
 
 Proyek ini membersihkan dan menganalisis dataset **Music_Genre** (50.005 baris, 18 kolom) menggunakan Python dan import pandas. Seluruh proses dipecah menjadi beberapa kode per tahap, dan setiap tahap menyimpan hasilnya ke file CSV baru agar progresnya terlihat.
+
 Tujuan Projek: Untuk mengetahui genre musik apa yang paling populer dan karakter audio apa yang membedakan tiap genre, key, dan mode.
 
 ## Struktur Folder
