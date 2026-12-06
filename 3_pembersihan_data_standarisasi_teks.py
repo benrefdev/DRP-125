@@ -2,7 +2,7 @@ import pandas as pd
 
 #TAHAPAN 3
 #Membaca file data perbaikan 2 lalu membentuk data frame
-df = pd.read_csv("2_hasil_hapus_data_duplikat.csv", sep=",")
+df = pd.read_csv("data_hasil_perbaikan/2_hasil_hapus_data_duplikat.csv", sep=",")
 
 #Kolom teks yang distandarisasi
 kolom_strip = ["artist_name", "track_name", "key", "mode",
@@ -30,4 +30,4 @@ for kolom in kolom_title:
 
 #Simpan file perbaikan 3
 print("\nFile disimpan ke 3_hasil_standarisasi_teks.csv\n")
-df.to_csv("3_hasil_standarisasi_teks.csv", index=False)
+df.to_csv("data_hasil_perbaikan/3_hasil_standarisasi_teks.csv", index=False)

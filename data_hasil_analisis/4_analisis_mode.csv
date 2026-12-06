@@ -1,0 +1,3 @@
+mode,jumlah_lagu,total_durasi_menit,rata_durasi_menit,rata_popularity,rata_danceability,rata_energy,rata_valence,rata_acousticness,rata_tempo,rata_loudness,porsi_pct
+Minor,13888,57244.11,4.12,44.53,0.57,0.61,0.45,0.3,118.92,-9.04,36.02
+Major,24668,100414.82,4.07,44.12,0.55,0.6,0.46,0.31,120.41,-9.15,63.98

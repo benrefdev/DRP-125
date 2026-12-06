@@ -2,7 +2,7 @@ import pandas as pd
 
 #INFORMASI DATA MENTAH
 #Membentuk data frame
-df = pd.read_csv("0_data_mentah(music_genre).csv", sep=",")
+df = pd.read_csv("data_mentah/music_genre.csv", sep=",")
 
 #Print informasi data frame
 print(df.shape)
