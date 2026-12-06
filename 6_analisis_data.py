@@ -32,7 +32,7 @@ print("\nTABEL KPI")
 print(kpi.to_string(index=False))
 
 #File hasil KPI disimpan
-kpi.to_csv("data_hasil_analisis/1_hasil_kpi.csv", index=False)
+kpi.to_csv("data_hasil_analisis/01_hasil_kpi.csv", index=False)
 
 
 #2-4_analisis_{kolom kategori}
@@ -60,7 +60,7 @@ for kolom in kolom_kategori:
     print(hasil.head(5).to_string(index=False))
 
     #File hasil masing-masing analisis kolom kategori disimpan
-    hasil.to_csv(f"data_hasil_analisis/{nomor}_analisis_{kolom}.csv", index=False)
+    hasil.to_csv(f"data_hasil_analisis/0{nomor}_analisis_{kolom}.csv", index=False)
     nomor += 1
 
 
@@ -78,7 +78,7 @@ print("\nTABEL TOP 10 ARTIS DENGAN POPULARITAS TERTINGGI")
 print(top_artis.to_string(index=False))
 
 #File hasil analisis peringkat popularitas disimpan
-top_artis.to_csv("data_hasil_analisis/5_peringkat_artis.csv", index=False)
+top_artis.to_csv("data_hasil_analisis/05_peringkat_artis.csv", index=False)
 
 
 #6_peringkat_genre
@@ -93,7 +93,7 @@ print("\nTABEL PERINGKAT GENRE BERDASARKAN RATA-RATA POPULARITAS")
 print(rank_genre.to_string(index=False))
 
 #File hasil analisis peringkat genre disimpan
-rank_genre.to_csv("data_hasil_analisis/6_peringkat_genre.csv", index=False)
+rank_genre.to_csv("data_hasil_analisis/06_peringkat_genre.csv", index=False)
 
 
 print("\nSemua hasil disimpan di folder: data_hasil_analisis/\n")
